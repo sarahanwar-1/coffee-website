@@ -1,0 +1,47 @@
+
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,300&display=swap");
+
+@import "tailwindcss";
+
+@theme {
+    --color-coffee-black: #09251C;
+    --color-coffee-brown: #4D2A00;
+    --color-coffee-orange: #A55704;
+    --color-coffee-cream: #F9E6A8;
+    --color-coffee-espresso: #1F140D;
+
+    --font-display: "Fraunces", serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+     scroll-padding-top: 112px;
+}
+
+body {
+    margin: 0;
+      padding-top: 112px;
+    background-color: #F9E6A8;
+    color: #09251C;
+    font-family: Arial, Helvetica, sans-serif;
+    -webkit-font-smoothing: antialiased;
+}
+
+button {
+    cursor: pointer;
+}
+
+::selection {
+    background-color: #4D2A00;
+    color: #F9E6A8;
+}
+
+:focus-visible {
+    outline: 2px solid #A55704;
+    outline-offset: 4px;
+}
+
