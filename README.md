@@ -1,5 +1,9 @@
 # React + Vite
 
+## Deploying to GitHub Pages
+
+The GitHub Actions workflow builds the app and deploys the generated `dist` directory. In the repository settings, set **Settings → Pages → Build and deployment → Source** to **GitHub Actions**. The workflow uses the `/coffee-website/` base path and publishes a fallback page for direct visits to app routes.
+
 This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
 
 Currently, two official plugins are available:
